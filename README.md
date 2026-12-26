@@ -1,5 +1,7 @@
 # Logo Is All You Need? — Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators
 
+[arXiv:2612.33148](https://arxiv.org/abs/2612.33148) · [Cite this paper](#citation) · [Download BibTeX](https://raw.githubusercontent.com/zqinglin/LogoIsAllYouNeed/main/citation.bib)
+
 > _AI video judges have been watching the watermark, not the video._
 
 ```bash
@@ -249,3 +251,19 @@ cd src/pift && conda env create -f environment.lock.yml && conda activate mantis
 - Operations (rename/edit/delete) are intended to happen **only inside this
   `Code/` folder**.
 - Original project files outside `Code/` are not modified by this package.
+
+## Citation
+
+If you use this work, please cite [our paper](https://arxiv.org/abs/2612.33148).
+
+```bibtex
+@misc{zeng2026logoneedshortcutlearning,
+      title={Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators},
+      author={Qinglin Zeng and Jusheng Zhang and Luozhang Xu and Jiangqi Huang and Ningyuan Liu and Jin Jiang and Keze Wang and Wenhao Wang},
+      year={2026},
+      eprint={2612.33148},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.33148},
+}
+```
