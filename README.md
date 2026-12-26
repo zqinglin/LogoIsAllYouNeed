@@ -267,3 +267,8 @@ If you use this work, please cite [our paper](https://arxiv.org/abs/2612.33148).
       url={https://arxiv.org/abs/2612.33148},
 }
 ```
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Third-party components retain their respective licenses.
